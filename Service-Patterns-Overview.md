@@ -1,3 +1,15 @@
+|&nbsp; [What are Service Patterns](#What-are-Service-Patterns) &nbsp;|
+&nbsp; [Where are they used](#Where-are-they-used) &nbsp;|
+&nbsp; [Who are they for](#Who-are-they-for) &nbsp;|
+&nbsp; [Why are they useful](#Why-are-they-useful) &nbsp;|
+&nbsp; [How do they work](#how-do-they-work) &nbsp;|
+
+
+|&nbsp; [What are Service Patterns](#What-are-Service-Patterns) &nbsp;|<br>
+|&nbsp; [Where are they used](#Where-are-they-used) &nbsp;|<br>
+|&nbsp; [Who are they for](#Who-are-they-for) &nbsp;|<br>
+|&nbsp; [Why are they useful](#Why-are-they-useful) &nbsp;|<br>
+|&nbsp; [How do they work](#how-do-they-work) &nbsp;|<br>
 
 
 ***
@@ -15,7 +27,6 @@ The Service Patterns are based on common high-level user journeys that break dow
 They are used where the Digital/Online journey starts as shown in the diagram below.<br>
 
 <img width="500" height="550" src="https://user-images.githubusercontent.com/61008571/75049445-1a4f1380-54c2-11ea-9351-beee86ee4b0a.png"/><br>
-
 
 ## Who are they for?<br>
 Ultimately the patterns are for the end user so that we can provide them with the best, most consistent experience possible. However, it is very important that they are understood and accepted by the services accommodating them.
