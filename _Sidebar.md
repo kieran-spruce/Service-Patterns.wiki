@@ -1,4 +1,4 @@
-### Service Patterns
+## Service Patterns
 
 Overview
 
