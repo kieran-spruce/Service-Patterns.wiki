@@ -1,18 +1,9 @@
-|&nbsp; [What are Service Patterns](#What-are-Service-Patterns) &nbsp;|
-&nbsp; [Where are they used](#Where-are-they-used) &nbsp;|
-&nbsp; [Who are they for](#Who-are-they-for) &nbsp;|
-&nbsp; [Why are they useful](#Why-are-they-useful) &nbsp;|
-&nbsp; [How do they work](#how-do-they-work) &nbsp;|
-
-
-|&nbsp; [What are Service Patterns](#What-are-Service-Patterns) &nbsp;|<br>
-|&nbsp; [Where are they used](#Where-are-they-used) &nbsp;|<br>
-|&nbsp; [Who are they for](#Who-are-they-for) &nbsp;|<br>
-|&nbsp; [Why are they useful](#Why-are-they-useful) &nbsp;|<br>
-|&nbsp; [How do they work](#how-do-they-work) &nbsp;|<br>
-
-
-***
+### Contents
+|&nbsp; [What are Service Patterns](#What-are-Service-Patterns) &nbsp; |
+&nbsp; [Where are they used](#Where-are-they-used) &nbsp; |
+&nbsp; [Who are they for](#Who-are-they-for) &nbsp; |<br>
+|&nbsp; [Why are they useful](#Why-are-they-useful) &nbsp; |
+&nbsp; [How do they work](#how-do-they-work) &nbsp; |
 
 > This page will address the what, where, who, why and how for Service Patterns. <br>
 > It should give a bit of information as to what separates it from the Design Patterns. <br>
