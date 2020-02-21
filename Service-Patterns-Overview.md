@@ -1,3 +1,7 @@
+
+
+***
+
 > This page will address the what, where, who, why and how for Service Patterns. <br>
 > It should give a bit of information as to what separates it from the Design Patterns. <br>
 > The specific information about the different Service Patterns will be covered on their own pages (see the sidebar).
@@ -27,7 +31,3 @@ There will be a series of steps to follow when deciding if/what patterns are sui
 4. There are now two possible routes:
      * If the service **does** meet the requirements, then continue to implement the patterns as standard.
      * If the service **does not** meet the requirements, then plan in the changes that they need to make in order to be able to accommodate the Service Patterns.
-
-
-
-
