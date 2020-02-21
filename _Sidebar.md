@@ -1,7 +1,5 @@
 ***
 
-<br>
-
 [Home](https://github.com/kieran-spruce/Service-Patterns/wiki)
 
 ***
