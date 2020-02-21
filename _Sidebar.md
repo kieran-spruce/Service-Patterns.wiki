@@ -1,4 +1,4 @@
-[Home](https://github.com/kieran-spruce/Service-Patterns/wiki/Patterns-Home)
+[Home](https://github.com/kieran-spruce/Service-Patterns/wiki)
 ***
 
 ## Service Patterns
