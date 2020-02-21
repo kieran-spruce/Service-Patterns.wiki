@@ -5,6 +5,8 @@
 |&nbsp; [Why are they useful](#Why-are-they-useful) &nbsp; |
 &nbsp; [How do they work](#how-do-they-work) &nbsp; |
 
+***
+
 > This page will address the what, where, who, why and how for Service Patterns. <br>
 > It should give a bit of information as to what separates it from the Design Patterns. <br>
 > The specific information about the different Service Patterns will be covered on their own pages (see the sidebar).
