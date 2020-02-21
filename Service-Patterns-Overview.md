@@ -1,6 +1,6 @@
-This page will address the what, where, who, why and how for Service Patterns. <br>
-It should give a bit of information as to what separates it from the Design Patterns. <br>
-The specific information about the different Service Patterns will be covered on their own pages (see the sidebar).
+> This page will address the what, where, who, why and how for Service Patterns. <br>
+> It should give a bit of information as to what separates it from the Design Patterns. <br>
+> The specific information about the different Service Patterns will be covered on their own pages (see the sidebar).
 
 ## What are Service Patterns?<br>
 The Service Patterns are based on common high-level user journeys that break down into the several different Design Patterns. The Service Pattern is the users’ reason for commencing their digital journey with the council. 
