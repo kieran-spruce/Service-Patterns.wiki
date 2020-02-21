@@ -3,7 +3,7 @@
 
 ## Service Patterns
 
-[Service Patterns Overview](https://github.com/kieran-spruce/Service-Patterns/wiki/Service-Patterns-Overview)
+[Overview](https://github.com/kieran-spruce/Service-Patterns/wiki/Service-Patterns-Overview)
 
 [Book Something](https://github.com/kieran-spruce/Service-Patterns/wiki/Book-Something)<br>
 [Pay for something](https://github.com/kieran-spruce/Service-Patterns/wiki/Pay-for-Something)<br>
