@@ -8,7 +8,7 @@ The Service Patterns are based on common high-level user journeys that break dow
 ## Where are they used?<br>
 They are used where the Digital/Online journey starts as shown in the diagram.<br>
 
-![Library Diagram (breakdown)](https://user-images.githubusercontent.com/61008571/75049445-1a4f1380-54c2-11ea-9351-beee86ee4b0a.png)
+<img width="500" height="550" src="https://user-images.githubusercontent.com/61008571/75049445-1a4f1380-54c2-11ea-9351-beee86ee4b0a.png"/><br>
 
 
 ## Who are they for?<br>
