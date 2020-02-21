@@ -6,7 +6,7 @@ The specific information about the different Service Patterns will be covered on
 The Service Patterns are based on common high-level user journeys that break down into the several different Design Patterns. The Service Pattern is the users’ reason for commencing their digital journey with the council. 
 
 ## Where are they used?<br>
-They are used where the Digital/Online journey starts as shown in the diagram.<br>
+They are used where the Digital/Online journey starts as shown in the diagram below.<br>
 
 <img width="500" height="550" src="https://user-images.githubusercontent.com/61008571/75049445-1a4f1380-54c2-11ea-9351-beee86ee4b0a.png"/><br>
 
