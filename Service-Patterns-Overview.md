@@ -7,7 +7,9 @@ The Service Patterns are based on common high-level user journeys that break dow
 
 ## Where are they used?<br>
 They are used where the Digital/Online journey starts as shown in the diagram.<br>
-[Insert the ‘Library Breakdown’ diagram]
+
+![Library Diagram (breakdown)](https://user-images.githubusercontent.com/61008571/75049445-1a4f1380-54c2-11ea-9351-beee86ee4b0a.png)
+
 
 ## Who are they for?<br>
 Ultimately the patterns are for the end user so that we can provide them with the best, most consistent experience possible. However, it is very important that they are understood and accepted by the services accommodating them.
