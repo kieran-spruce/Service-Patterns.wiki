@@ -9,7 +9,7 @@
 
 [&mdash;&nbsp;&nbsp; How do they work?](#How-do-they-work)<br>
 
-<hr width="80%">
+<hr width="40%">
 
 ## What are Service Patterns?<br>
 The Service Patterns are based on common high-level user journeys that break down into the several different Design Patterns. The Service Pattern is the users’ reason for commencing their digital journey with the council. 
