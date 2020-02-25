@@ -1,9 +1,11 @@
 ### Content
+[&mdash;&nbsp;&nbsp; When to use this pattern](#When-to-use-this-pattern)<br>
 
-| &nbsp; [](#) &nbsp; |
-&nbsp; [](#) &nbsp; |
-&nbsp; [](#) &nbsp; | 
-&nbsp; [](#) &nbsp; |<br>
+[&mdash;&nbsp;&nbsp; Possible flows](#Possible-flows)<br>
+
+[&mdash;&nbsp;&nbsp; Service requirements](#Service-requirements)<br>
+
+[&mdash;&nbsp;&nbsp; Live example](#Video-of-live-example)<br>
 
 <hr width="40%">
 
