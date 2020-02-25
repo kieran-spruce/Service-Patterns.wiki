@@ -1,1 +1,35 @@
-[To be developed]
+## Content
+
+| &nbsp; [](#) &nbsp; |
+&nbsp; [](#) &nbsp; |
+&nbsp; [](#) &nbsp; | 
+&nbsp; [](#) &nbsp; |<br>
+
+<hr width="75%">
+
+# When to use this pattern:
+
+[insert text]<br>
+
+  * Scenario 1:&nbsp; [insert scenario]<br>
+
+# Possible flows:
+
+<img width="800" height="260" src="[insert image link]"/><br>
+<br>
+[] &nbsp;>&nbsp; [] &nbsp;>&nbsp; [] &nbsp;>&nbsp; [] &nbsp;>&nbsp; [] &nbsp;>&nbsp; [] &nbsp;>&nbsp; [Manage] &nbsp;>&nbsp; []<br>
+
+[insert links to design pattern pages]
+
+# Service requirements
+
+1.	&nbsp;&nbsp;[insert requirement 1]<br>
+
+2.	&nbsp;&nbsp;[insert requirement 2]
+3.	&nbsp;&nbsp;[insert requirement 3]
+
+# Video of live example:
+
+[Insert video here]<br>
+[Use a screenshot as the link image]<br>
+[Store in Buto]
