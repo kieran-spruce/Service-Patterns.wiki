@@ -4,7 +4,7 @@
 &nbsp; [Possible flows](#Possible-flows) &nbsp; |
 &nbsp; [Service requirements](#Service-requirements) &nbsp; |<br>
 
-<hr width="80%">
+<hr width="75%">
 
 # When to use this pattern:
 
