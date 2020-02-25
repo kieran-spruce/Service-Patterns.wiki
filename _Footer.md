@@ -1,2 +1,2 @@
-[Return to top](#Contents)
+ <a href="#top">Back to top</a>
 
