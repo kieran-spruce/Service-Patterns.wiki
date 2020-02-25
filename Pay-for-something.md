@@ -11,8 +11,7 @@
 ## When to use this pattern:
 
 [insert text]<br>
-
-  * Scenario 1:&nbsp; [insert scenario]<br>
+  * Scenario 1:&nbsp; [insert scenario]
 <br>
 
 ## Possible flows:
@@ -38,4 +37,5 @@
 [Insert video here]<br>
 [Use a screenshot as the link image]<br>
 [Store in Buto]
+<br>
 <br>
