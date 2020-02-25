@@ -13,23 +13,28 @@
 
 ## What are Service Patterns?<br>
 The Service Patterns are based on common high-level user journeys that break down into the several different Design Patterns. The Service Pattern is the users’ reason for commencing their digital journey with the council. 
+
 <br>
 
 ## Where are they used?<br>
 They are used where the Digital/Online journey starts as shown in the diagram below.<br>
 
 <img width="500" height="550" src="https://user-images.githubusercontent.com/61008571/75049445-1a4f1380-54c2-11ea-9351-beee86ee4b0a.png"/><br>
+
 <br>
 
 ## Who are they for?<br>
 Ultimately the patterns are for the end user so that we can provide them with the best, most consistent experience possible. However, it is very important that they are understood and accepted by the services accommodating them.
+
 <br>
 
 ## Why are they useful?<br>
 They have been rigorously tested with users in order to provide the best experience possible in most situations. As a council we want to show consistency across as many services as possible and the patterns are a great starting point for this. On top of this, they should also make the back-office processes for the service much easier to handle day-to-day.
+
 <br>
 
 ## How do they work?<br>
+
 There will be a series of steps to follow when deciding if/what patterns are suitable:
 1. Conduct the usual as-is process with the service.
 2. Decide if Patterns are suitable based on their process.
