@@ -16,4 +16,4 @@ The differing step is that the service may or may not require payment from the u
 [User Details] &nbsp;>&nbsp; [Eligibility Questions] &nbsp;>&nbsp; [Check] &nbsp;>&nbsp; [Book] &nbsp;>&nbsp; [Pay] &nbsp;>&nbsp; [Success, Error/Endpoint] &nbsp;>&nbsp; [Manage] &nbsp;>&nbsp; [Notify]
 
 ***
-<img width="610" height="260" src="https://user-images.githubusercontent.com/61008571/75243699-45877a80-57c2-11ea-8d40-e0ea61998c50.png"/>
+<img width="595" height="260" src="https://user-images.githubusercontent.com/61008571/75243699-45877a80-57c2-11ea-8d40-e0ea61998c50.png"/>
