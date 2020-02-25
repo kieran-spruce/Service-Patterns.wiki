@@ -1,12 +1,17 @@
-## Contents
+### Contents
+[&mdash;&nbsp;&nbsp; When to use this pattern](#When-to-use-this-pattern)<br>
 
-| &nbsp; [When to use this pattern](#When-to-use-this-pattern) &nbsp; |
-&nbsp; [Possible flows](#Possible-flows) &nbsp; |
-&nbsp; [Service requirements](#Service-requirements) &nbsp; | &nbsp; [Live example](#Video-of-live-example) &nbsp; |<br>
+[&mdash;&nbsp;&nbsp; Possible flows](#Possible-flows)<br>
+
+[&mdash;&nbsp;&nbsp; Service requirements](#Service-requirements)<br>
+
+[&mdash;&nbsp;&nbsp; Live example](#Video-of-live-example)<br>
+
+
 
 <hr width="75%">
 
-# When to use this pattern:
+## When to use this pattern:
 
 There are two possible scenarios to use this Service Pattern. They are both similar apart from one step.<br>
 
@@ -15,7 +20,7 @@ There are two possible scenarios to use this Service Pattern. They are both simi
 
 The differing step is that the service may or may not require payment from the user. Therefore the ‘Pay’ design pattern will be dropped if not necessary. This can be seen in the Pattern flow below.
 
-# Possible flows:
+## Possible flows:
 
 <img width="800" height="260" src="https://user-images.githubusercontent.com/61008571/75243690-40c2c680-57c2-11ea-981e-4e8b3fcc911e.png"/><br>
 <br>
@@ -30,7 +35,7 @@ The differing step is that the service may or may not require payment from the u
 
 [insert links to design pattern pages]
 
-# Service requirements
+## Service requirements
 
 1.	&nbsp;&nbsp;Must have the booking system already implemented<br>
 
@@ -42,7 +47,7 @@ The differing step is that the service may or may not require payment from the u
 7.	&nbsp;&nbsp;The booking restrictions must be clear (i.e. booking must be made within a specific time frame)
 8.	&nbsp;&nbsp;Cannot offer re-occurring appointments
 
-# Video of live example:
+## Video of live example:
 
 [Insert video here]<br>
 [Use a screenshot as the link image]<br>
