@@ -7,9 +7,7 @@
 
 [&mdash;&nbsp;&nbsp; Live example](#Video-of-live-example)<br>
 
-
-
-<hr width="75%">
+<hr width="50%">
 
 ## When to use this pattern:
 
