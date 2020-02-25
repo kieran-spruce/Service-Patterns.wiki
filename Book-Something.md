@@ -1,5 +1,11 @@
 ## Content
 
+| &nbsp; [When to use this pattern](#When-to-use-this-pattern) &nbsp; |
+&nbsp; [Possible flows](#Possible-flows) &nbsp; |
+&nbsp; [Service requirements](#Service-requirements) &nbsp; |<br>
+
+<hr width="80%">
+
 # When to use this pattern:
 
 There are two possible scenarios to use this Service Pattern. They are both similar apart from one step.<br>
@@ -9,7 +15,7 @@ There are two possible scenarios to use this Service Pattern. They are both simi
 
 The differing step is that the service may or may not require payment from the user. Therefore the ‘Pay’ design pattern will be dropped if not necessary. This can be seen in the Pattern flow below.
 
-# Possible Flows:
+# Possible flows:
 
 <img width="800" height="260" src="https://user-images.githubusercontent.com/61008571/75243690-40c2c680-57c2-11ea-981e-4e8b3fcc911e.png"/><br>
 <br>
@@ -20,7 +26,7 @@ The differing step is that the service may or may not require payment from the u
 <br>
 [User Details] &nbsp;>&nbsp; [Eligibility Questions] &nbsp;>&nbsp; [Check] &nbsp;>&nbsp; [Book] &nbsp;>&nbsp; [Success, Error/Endpoint] &nbsp;>&nbsp; [Manage] &nbsp;>&nbsp; [Notify]
 
-# Service Requirements
+# Service requirements
 
 1.	&nbsp;&nbsp;Must have the booking system already implemented<br>
 
