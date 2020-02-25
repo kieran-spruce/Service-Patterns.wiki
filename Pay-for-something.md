@@ -4,9 +4,8 @@
 &nbsp; [](#) &nbsp; |
 &nbsp; [](#) &nbsp; | 
 &nbsp; [](#) &nbsp; |<br>
-<br>
 
-<hr width="75%">
+<hr width="40%">
 
 ## When to use this pattern:
 
