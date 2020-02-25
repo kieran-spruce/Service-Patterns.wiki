@@ -1,4 +1,4 @@
-## Content
+## Contents
 
 | &nbsp; [When to use this pattern](#When-to-use-this-pattern) &nbsp; |
 &nbsp; [Possible flows](#Possible-flows) &nbsp; |
