@@ -40,4 +40,6 @@ The differing step is that the service may or may not require payment from the u
 
 # Video of live example:
 
-[Insert video image here]
+[Insert video here]
+[Use a screenshot as the link image]
+[Store in 
