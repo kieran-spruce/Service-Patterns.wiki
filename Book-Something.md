@@ -2,7 +2,7 @@
 
 | &nbsp; [When to use this pattern](#When-to-use-this-pattern) &nbsp; |
 &nbsp; [Possible flows](#Possible-flows) &nbsp; |
-&nbsp; [Service requirements](#Service-requirements) &nbsp; |<br>
+&nbsp; [Service requirements](#Service-requirements) &nbsp; | &nbsp; [Live example](#Video-of-live-example) &nbsp; |<br>
 
 <hr width="75%">
 
@@ -38,3 +38,6 @@ The differing step is that the service may or may not require payment from the u
 7.	&nbsp;&nbsp;The booking restrictions must be clear (i.e. booking must be made within a specific time frame)
 8.	&nbsp;&nbsp;Cannot offer re-occurring appointments
 
+# Video of live example:
+
+[Insert video image here]
