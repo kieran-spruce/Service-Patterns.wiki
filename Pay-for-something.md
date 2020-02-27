@@ -41,7 +41,7 @@
 <br>
 <br>
 
-<a href="https://github.com/kieran-spruce/Service-Patterns/wiki" title="Previous Page">
+<a href="https://github.com/kieran-spruce/Service-Patterns/wiki/Book-Something" title="Previous Page">
 
 <img align="left" width="100px" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/previous%20button.png"></a>
 
