@@ -50,5 +50,5 @@ There will be a series of steps to follow when deciding if/what patterns are sui
 
 <a href="[insert page to go to]" title="Next page">
 
-<img align="right" width="50px" src="[insert image link]" alt="go to next page"></a>
+<img align="right" width="100px" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Next%20button.png" alt="go to next page"></a>
 
