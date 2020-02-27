@@ -21,7 +21,9 @@ They are made up of several of the Design Patterns in a specific order. This cre
 ## Where are they used?<br>
 They are used where the Digital/Online journey starts as shown in the diagram below.<br>
 
-<img width="500" height="550" src="https://user-images.githubusercontent.com/61008571/75049445-1a4f1380-54c2-11ea-9351-beee86ee4b0a.png"/><br>
+<a href="https://user-images.githubusercontent.com/61008571/75049445-1a4f1380-54c2-11ea-9351-beee86ee4b0a.png" title="View larger image">
+
+<img width="500" height="550" src="https://user-images.githubusercontent.com/61008571/75049445-1a4f1380-54c2-11ea-9351-beee86ee4b0a.png" alt="the breakdown of Services to show where patterns fit in"></a><br>
 
 <br>
 
