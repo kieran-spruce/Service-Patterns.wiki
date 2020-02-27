@@ -44,11 +44,11 @@ There will be a series of steps to follow when deciding if/what patterns are sui
      * If the service **does not** meet the requirements, then plan in the changes that they need to make in order to be able to accommodate the Service Patterns.
 <br>
 
-<a href="https://github.com/Jamesnewsham/Patterns/wiki/Address-picker" title="Next page">
+<a href="[insert page to go to]" title="Previous Page">
 
-<img align="left" width="50px" src="https://raw.githubusercontent.com/Jamesnewsham/Patterns/master/Images/9.5-512.png" alt="Check eligibility, before you apply user flow"></a>
+<img align="left" width="50px" src="[insert image link]" alt="go to previous page"></a>
 
-<a href="https://github.com/Jamesnewsham/Patterns/wiki/Address-picker" title="Next page">
+<a href="[insert page to go to]" title="Next page">
 
-<img align="right" width="50px" src="https://raw.githubusercontent.com/Jamesnewsham/Patterns/master/Images/9.5-512%20(1).png" alt="Check eligibility, before you apply user flow"></a>
+<img align="right" width="50px" src="[insert image link]" alt="go to next page"></a>
 
