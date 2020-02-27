@@ -12,7 +12,9 @@
 <hr width="40%">
 
 ## What are Service Patterns?<br>
-The Service Patterns are based on common high-level user journeys that break down into the several different Design Patterns. The Service Pattern is the users’ reason for commencing their digital journey with the council. 
+Although as a council we offer many very different types of services, we recognise that there are common things that customers want to do ie: to book or pay for a service.  The Service Patterns provide a consistent way for customers to do these common things across various services
+They are made up of several of the Design Patterns in a specific order. This creates common flows across many different council services.
+
 
 <br>
 
@@ -24,12 +26,12 @@ They are used where the Digital/Online journey starts as shown in the diagram be
 <br>
 
 ## Who are they for?<br>
-Ultimately the patterns are for the end user so that we can provide them with the best, most consistent experience possible. However, it is very important that they are understood and accepted by the services accommodating them.
+Ultimately the patterns are for the end user so that we can provide them with the best, most consistent experience possible.  On a practical level they are used by change agents (BA, Service Designer, project manager etc) to guide them through the questions they need to ask the service to ensure that the pattern is suitable and can work effectively.
 
 <br>
 
 ## Why are they useful?<br>
-They have been rigorously tested with users in order to provide the best experience possible in most situations. As a council we want to show consistency across as many services as possible and the patterns are a great starting point for this. On top of this, they should also make the back-office processes for the service much easier to handle day-to-day.
+The patterns allow us to replicate best practice and offer a consistent, yet tailored, service to end users.  They have been rigorously tested with users in order to provide the best and most consistent service to users across our services.  By re-using our designs and user research we can reduce any variation that doesn’t add value.  This helps reduce costs and makes our processes easier to manage.
 
 <br>
 
@@ -37,11 +39,11 @@ They have been rigorously tested with users in order to provide the best experie
 
 There will be a series of steps to follow when deciding if/what patterns are suitable:
 1. Conduct the usual as-is process with the service.
-2. Decide if Patterns are suitable based on their process.
+2. Understand where services want to get to and decide if the patterns are suitable based on their needs.
 3. Look at the service requirements for the pattern you have selected and decide whether these are met by the service.
 4. There are now two possible routes:
      * If the service **does** meet the requirements, then continue to implement the patterns as standard.
-     * If the service **does not** meet the requirements, then plan in the changes that they need to make in order to be able to accommodate the Service Patterns.
+     * If the service **does not** meet the requirements then discuss with them whether they are willing and able to change to accommodate the pattern or if there is enough value in instead taking a bespoke approach to address their needs.
 <br>
 
 <a href="https://github.com/kieran-spruce/Service-Patterns/wiki" title="Previous Page">
