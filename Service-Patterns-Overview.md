@@ -46,7 +46,7 @@ There will be a series of steps to follow when deciding if/what patterns are sui
 
 <a href="[insert page to go to]" title="Previous Page">
 
-<img align="left" width="50px" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/previous%20button.png"></a>
+<img align="left" width="100px" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/previous%20button.png"></a>
 
 <a href="[insert page to go to]" title="Next page">
 
