@@ -44,7 +44,7 @@ There will be a series of steps to follow when deciding if/what patterns are sui
      * If the service **does not** meet the requirements, then plan in the changes that they need to make in order to be able to accommodate the Service Patterns.
 <br>
 
-<a href="[insert page to go to]" title="Previous Page">
+<a href="https://github.com/kieran-spruce/Service-Patterns/wiki" title="Previous Page">
 
 <img align="left" width="100px" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/previous%20button.png"></a>
 
