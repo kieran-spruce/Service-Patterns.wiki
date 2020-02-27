@@ -1,4 +1,4 @@
-### Contents
+### Page contents
 [&mdash;&nbsp;&nbsp; What are Service Patterns?](#What-are-Service-Patterns)<br>
 
 [&mdash;&nbsp;&nbsp; Where are they used?](#Where-are-they-used)<br>
