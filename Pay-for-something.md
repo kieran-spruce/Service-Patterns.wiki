@@ -39,6 +39,7 @@
 [Use a screenshot as the link image]<br>
 [Store in Buto]
 <br>
+<br>
 
 <a href="https://github.com/kieran-spruce/Service-Patterns/wiki" title="Previous Page">
 
