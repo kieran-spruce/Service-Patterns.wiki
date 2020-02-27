@@ -45,6 +45,6 @@
 
 <img align="left" width="100px" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/previous%20button.png"></a>
 
-<a href="https://github.com/kieran-spruce/Service-Patterns/wiki/Book-Something" title="Next page">
+<a href="https://github.com/kieran-spruce/Service-Patterns/wiki/Order-Something" title="Next page">
 
 <img align="right" width="100px" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Next%20button.png" alt="go to next page"></a>
