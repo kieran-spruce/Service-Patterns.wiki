@@ -58,3 +58,11 @@ The differing step is that the service may or may not require payment from the u
 [Store in Buto]
 
 <br>
+
+<a href="https://github.com/kieran-spruce/Service-Patterns/wiki" title="Previous Page">
+
+<img align="left" width="100px" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/previous%20button.png"></a>
+
+<a href="https://github.com/kieran-spruce/Service-Patterns/wiki/Book-Something" title="Next page">
+
+<img align="right" width="100px" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Next%20button.png" alt="go to next page"></a>
