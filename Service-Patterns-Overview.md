@@ -48,11 +48,4 @@ There will be a series of steps to follow when deciding if/what patterns are sui
      * If the service **does not** meet the requirements then discuss with them whether they are willing and able to change to accommodate the pattern or if there is enough value in instead taking a bespoke approach to address their needs.
 <br>
 
-<a href="https://github.com/kieran-spruce/Service-Patterns/wiki" title="Previous Page">
-
-<img align="left" width="100px" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/previous%20button.png"></a>
-
-<a href="https://github.com/kieran-spruce/Service-Patterns/wiki/Book-Something" title="Next page">
-
-<img align="right" width="100px" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Next%20button.png" alt="go to next page"></a>
 
