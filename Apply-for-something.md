@@ -42,6 +42,4 @@
 <br>
 
 
-<a href="https://github.com/kieran-spruce/Service-Patterns/wiki/Track-Something" title="Previous Page">
 
-<img align="left" width="100px" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/previous%20button.png"></a>
