@@ -1,11 +1,8 @@
 ### Page contents
-[&mdash;&nbsp;&nbsp; When to use this pattern](#When-to-use-this-pattern)<br>
-
-[&mdash;&nbsp;&nbsp; Possible flows](#Possible-flows)<br>
-
-[&mdash;&nbsp;&nbsp; Service requirements](#Service-requirements)<br>
-
-[&mdash;&nbsp;&nbsp; Live example](#Video-of-live-example)<br>
+[&ndash;&nbsp;&nbsp; When to use this pattern](#When-to-use-this-pattern)<br
+[&ndash;&nbsp;&nbsp; Possible flows](#Possible-flows)<br>
+[&ndash;&nbsp;&nbsp; Service requirements](#Service-requirements)<br>
+[&ndash;&nbsp;&nbsp; Live example](#Video-of-live-example)<br>
 
 <hr width="40%">
 
