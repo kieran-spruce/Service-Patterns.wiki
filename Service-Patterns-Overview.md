@@ -1,13 +1,9 @@
 ### Page contents
-[&mdash;&nbsp;&nbsp; What are Service Patterns?](#What-are-Service-Patterns)<br>
-
-[&mdash;&nbsp;&nbsp; Where are they used?](#Where-are-they-used)<br>
-
-[&mdash;&nbsp;&nbsp; Who are they for?](#Who-are-they-for)<br>
-
-[&mdash;&nbsp;&nbsp; Why are they useful?](#Why-are-they-useful)<br>
-
-[&mdash;&nbsp;&nbsp; How do they work?](#How-do-they-work)<br>
+[&ndash;&nbsp;&nbsp; What are Service Patterns?](#What-are-Service-Patterns)
+[&ndash;&nbsp;&nbsp; Where are they used?](#Where-are-they-used)
+[&ndash;&nbsp;&nbsp; Who are they for?](#Who-are-they-for)
+[&ndash;&nbsp;&nbsp; Why are they useful?](#Why-are-they-useful)
+[&ndash;&nbsp;&nbsp; How do they work?](#How-do-they-work)<br>
 
 <hr width="40%">
 
