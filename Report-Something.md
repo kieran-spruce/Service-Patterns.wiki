@@ -8,7 +8,14 @@
 
 ## When to use this pattern:
 
-[insert text here]
+This pattern should be used when the users’ reason for commencing their online journey is to report one of the following: an asset, a person or an incident. The ‘thing’ the user has reported should be causing a nuisance or it simply needs to be sorted out.<br>
+
+An example of this could be one of the following: Reporting an accident or injury in work, reporting some accumulated waste on private property, reporting a faulty street light or even reporting flooding in your local area.<br>
+
+The potential scenarios we have identified are as follows:
+   * Scenario 1:&nbsp; The user wants to report a council **asset** using a mapping tool.
+   * Scenario 2:&nbsp; The user wants to report an **issue** on public or private property (non-council asset)
+   * Scenario 3:&nbsp; The user wants to report an **incident**
 
 <br>
 
