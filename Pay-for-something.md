@@ -14,21 +14,12 @@
 
 ## Possible flows:
 
-<a href="[insert flow link]" title="View larger image">
-<img width="800" height="260" src="[insert flow link]"/></a><br>
+<a href="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Pay%20for%20something_Flow.png" title="View larger image">
+<img width="800" height="260" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Pay%20for%20something_Flow.png"/></a><br>
 
 <br>
 
 [User Details](insert link here) &nbsp;>&nbsp; [Eligibility Questions](insert link here) &nbsp;>&nbsp; [Check](insert link here) &nbsp;>&nbsp; [Book](insert link here) &nbsp;>&nbsp; [Pay](insert link here) &nbsp;>&nbsp; [Success, Error/Endpoint](insert link here) &nbsp;>&nbsp; [Manage](insert link here) &nbsp;>&nbsp; [Notify](insert link here)<br>
-
-[insert links to design pattern pages]
-
-***
-
-<a href="[insert flow link]" title="View larger image">
-<img width="600" height="260" src="[insert flow link]"/></a><br>
-<br>
-[User Details](insert link here) &nbsp;>&nbsp; [Eligibility Questions](insert link here) &nbsp;>&nbsp; [Check](insert link here) &nbsp;>&nbsp; [Book](insert link here) &nbsp;>&nbsp; [Success, Error/Endpoint](insert link here) &nbsp;>&nbsp; [Manage](insert link here) &nbsp;>&nbsp; [Notify](insert link here)<br>
 
 [insert links to design pattern pages]
 
