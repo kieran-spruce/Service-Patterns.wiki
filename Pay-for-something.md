@@ -32,15 +32,14 @@ So far, there is only scenario that we can think of this<br>
 
 ## Service requirements
 
-1.	&nbsp;&nbsp;<br>
+1.	&nbsp;&nbsp;Must know what details you need to collect from the user<br>
 
-2.	&nbsp;&nbsp;
-3.	&nbsp;&nbsp;
-4.	&nbsp;&nbsp;
-5.	&nbsp;&nbsp;
-6.	&nbsp;&nbsp;
-7.	&nbsp;&nbsp;
-8.	&nbsp;&nbsp;
+2.	&nbsp;&nbsp;Must be no follow up appointments (unless its debt recovery or debt advice)
+3.	&nbsp;&nbsp;Must be able to accept online payments
+4.	&nbsp;&nbsp;Must know the pricing for your service
+5.	&nbsp;&nbsp;If offering direct debit, then must gather the required information to notify the user
+6.	&nbsp;&nbsp;Must have a refund policy already in place
+7.	&nbsp;&nbsp;Must have a debt recovery process in place
 
 <br>
 
