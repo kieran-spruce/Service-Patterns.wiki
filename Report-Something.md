@@ -21,21 +21,38 @@ The potential scenarios we have identified are as follows:
 
 ## Possible flows:
 
-<a href="[insert flow link]" title="View larger image">
-<img width="800" height="260" src="[insert flow link]"/></a><br>
+**Scenario 1**: &nbsp;The user wants to report a council asset using a mapping tool.<br>
+<br>
+<a href="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Report%20Something%20(asset)_Flow.png" title="View larger image">
+<img height="260" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Report%20Something%20(asset)_Flow.png"/></a><br>
 
 <br>
 
-[User Details](insert link here) &nbsp;>&nbsp; [Eligibility Questions](insert link here) &nbsp;>&nbsp; [Check](insert link here) &nbsp;>&nbsp; [Book](insert link here) &nbsp;>&nbsp; [Pay](insert link here) &nbsp;>&nbsp; [Success, Error/Endpoint](insert link here) &nbsp;>&nbsp; [Manage](insert link here) &nbsp;>&nbsp; [Notify](insert link here)<br>
+[Report an asset](insert link here) &nbsp;>&nbsp; [Eligibility Questions](insert link here) &nbsp;>&nbsp; [Success, Error/Endpoint](insert link here) &nbsp;>&nbsp; [Manage](insert link here)<br>
 
 [insert links to design pattern pages]
 
 ***
 
-<a href="[insert flow link]" title="View larger image">
-<img width="600" height="260" src="[insert flow link]"/></a><br>
+**Scenario 2**: &nbsp;The user wants to report an issue on public or private property (non-council asset).<br>
 <br>
-[User Details](insert link here) &nbsp;>&nbsp; [Eligibility Questions](insert link here) &nbsp;>&nbsp; [Check](insert link here) &nbsp;>&nbsp; [Book](insert link here) &nbsp;>&nbsp; [Success, Error/Endpoint](insert link here) &nbsp;>&nbsp; [Manage](insert link here) &nbsp;>&nbsp; [Notify](insert link here)<br>
+<a href="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Report%20Something%20(issue)_Flow.png" title="View larger image">
+<img height="260" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Report%20Something%20(issue)_Flow.png"/></a><br>
+<br>
+[User Details](insert link here) &nbsp;>&nbsp; [Eligibility Questions](insert link here) &nbsp;>&nbsp; [Success, Error/Endpoint](insert link here) &nbsp;>&nbsp; [Manage](insert link here) &nbsp;>&nbsp; [Notify](insert link here)<br>
+<br>
+
+[insert links to design pattern pages]
+
+***
+
+**Scenario 3**: &nbsp;The user wants to report an incident.<br>
+<br>
+<a href="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Report%20Something%20(incident)_Flow.png" title="View larger image">
+<img height="260" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Report%20Something%20(incident)_Flow.png"/></a><br>
+<br>
+[User Details](insert link here) &nbsp;>&nbsp; [Eligibility Questions](insert link here) &nbsp;>&nbsp; [Success, Error/Endpoint](insert link here) &nbsp;>&nbsp; [Document Upload](insert link here) &nbsp;>&nbsp; [Check](insert link here) &nbsp;>&nbsp; [Notify](insert link here)<br>
+<br>
 
 [insert links to design pattern pages]
 
@@ -43,15 +60,22 @@ The potential scenarios we have identified are as follows:
 
 ## Service requirements
 
-1.	&nbsp;&nbsp;<br>
+1.	&nbsp;&nbsp;Must know all the information you need to gather from your user<br>
 
-2.	&nbsp;&nbsp;
-3.	&nbsp;&nbsp;
-4.	&nbsp;&nbsp;
-5.	&nbsp;&nbsp;
-6.	&nbsp;&nbsp;
-7.	&nbsp;&nbsp;
-8.	&nbsp;&nbsp;
+2.	&nbsp;&nbsp;Must have your assets mapped on the ‘correct’ system
+3.	&nbsp;&nbsp;Must be able to tell the user if the asset has already been reported
+4.	&nbsp;&nbsp;Each asset must be able to be easily referenced
+5.	&nbsp;&nbsp;Must have a case management system in place
+6.	&nbsp;&nbsp;Must have staff in place to go and assess the report
+7.	&nbsp;&nbsp;Must know if additional information is required. &nbsp;If so, must give option for user to give this information
+8.	&nbsp;&nbsp;Must have ‘further contact’ option for after the user has made the report
+9.	&nbsp;&nbsp;Must know the users next steps and be able to give these clearly
+10.	&nbsp;&nbsp;Must know if image upload functionality is required or wanted
+11.	&nbsp;&nbsp;Must have somewhere to store photos if required
+12.	&nbsp;&nbsp;If necessary, must have process in place to flag the emergency services
+13.	&nbsp;&nbsp;If necessary, must have suitable team management system(s) in place (rotas, chats, notify etc.)
+14.	&nbsp;&nbsp;If necessary, must have an escalation process in place.
+
 
 <br>
 
