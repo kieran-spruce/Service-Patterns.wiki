@@ -11,8 +11,8 @@
 This pattern should be used when the users’ reason for commencing their online journey with the council is to Order Something from a service. This is where an appointment is not required (the user does not need to be there to receive the service).
 A good example of this, is when the user is receiving an additional bin. The customer does not need to be at home for this.
 There are two possible scenarios for the user here:
-   * Scenario 1:  The user has ordered something that they **do** need to pay for.
-   * Scenario 2:  The user has ordered something that they **do not** need to pay for.
+   * Scenario 1:&nbsp; The user has ordered something that they **do** need to pay for.
+   * Scenario 2:&nbsp; The user has ordered something that they **do not** need to pay for.
 
 <br>
 
