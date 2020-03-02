@@ -41,15 +41,23 @@ The differing step is that the service may or may not require payment from the u
 
 ## Service requirements
 
-1.	&nbsp;&nbsp;Must have the booking system already implemented<br>
+1.	&nbsp;&nbsp;Must know what details you need to collect from the user <br>
 
-2.	&nbsp;&nbsp;Must already be comfortable using the booking system
-3.	&nbsp;&nbsp;Must offer one or more of the previously mentioned user needs
-4.	&nbsp;&nbsp;Must be able to represent your appointments in a calendar style format
-5.	&nbsp;&nbsp;Must know the dates that your appointments will be on
-6.	&nbsp;&nbsp;The times of these appointments must also be known
-7.	&nbsp;&nbsp;The booking restrictions must be clear (i.e. booking must be made within a specific time frame)
-8.	&nbsp;&nbsp;Cannot offer re-occurring appointments
+2.	&nbsp;&nbsp;The service must be willing and able to send notifications to customer 
+3.	&nbsp;&nbsp;Must know all the info you need to gather from the user
+4.	&nbsp;&nbsp;Must have the booking system already implemented
+5.	&nbsp;&nbsp;Must understand how the booking system works
+6.	&nbsp;&nbsp;Must know of any unique booking restrictions/rules
+7.	&nbsp;&nbsp;Must know the days that your appointments are on
+8.	&nbsp;&nbsp;Must know the start times for your appointments
+9.	&nbsp;&nbsp;Must know the length of their appointments
+10.	&nbsp;&nbsp;Must be able to represent appointments in a calendar style format
+11.	&nbsp;&nbsp;Cannot offer re-occurring appointments
+12.	&nbsp;&nbsp;Must be okay with only accepting upfront payments (if payment required)
+13.	&nbsp;&nbsp;Must be able to accept online payments (if payment required)
+14.	&nbsp;&nbsp;Must know the pricing for your service (if payment required)
+15.	&nbsp;&nbsp;Must have an idea of how the user can cancel/rearrange their appointment
+16.	&nbsp;&nbsp;Must have a refund policy in place (if payment required)
 
 <br>
 
