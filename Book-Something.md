@@ -24,7 +24,7 @@ The differing step is that the service may or may not require payment from the u
 
 <br>
 
-[User Details] &nbsp;>&nbsp; [Eligibility Questions] &nbsp;>&nbsp; [Check] &nbsp;>&nbsp; [Book] &nbsp;>&nbsp; [Pay] &nbsp;>&nbsp; [Success, Error/Endpoint] &nbsp;>&nbsp; [Manage] &nbsp;>&nbsp; [Notify]<br>
+[User Details](insert link here) &nbsp;>&nbsp; [Eligibility Questions](insert link here) &nbsp;>&nbsp; [Check](insert link here) &nbsp;>&nbsp; [Book](insert link here) &nbsp;>&nbsp; [Pay](insert link here) &nbsp;>&nbsp; [Success, Error/Endpoint](insert link here) &nbsp;>&nbsp; [Manage](insert link here) &nbsp;>&nbsp; [Notify](insert link here)<br>
 
 [insert links to design pattern pages]
 
