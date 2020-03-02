@@ -20,7 +20,8 @@ The differing step is that the service may or may not require payment from the u
 ## Possible flows:
 
 <a href="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Book%20Something%20(with%20pay)_Flow.png" title="View larger image">
-<img width="800" height="260" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Book%20Something%20(with%20pay)_Flow.png"/><br>
+<img width="800" height="260" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Book%20Something%20(with%20pay)_Flow.png"/></a><br>
+
 <br>
 
 [User Details] &nbsp;>&nbsp; [Eligibility Questions] &nbsp;>&nbsp; [Check] &nbsp;>&nbsp; [Book] &nbsp;>&nbsp; [Pay] &nbsp;>&nbsp; [Success, Error/Endpoint] &nbsp;>&nbsp; [Manage] &nbsp;>&nbsp; [Notify]<br>
@@ -30,7 +31,7 @@ The differing step is that the service may or may not require payment from the u
 ***
 
 <a href="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Book%20Something%20(without%20pay)_Flow.png" title="View larger image">
-<img width="600" height="260" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Book%20Something%20(without%20pay)_Flow.png"/><br>
+<img width="600" height="260" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Book%20Something%20(without%20pay)_Flow.png"/></a><br>
 <br>
 [User Details] &nbsp;>&nbsp; [Eligibility Questions] &nbsp;>&nbsp; [Check] &nbsp;>&nbsp; [Book] &nbsp;>&nbsp; [Success, Error/Endpoint] &nbsp;>&nbsp; [Manage] &nbsp;>&nbsp; [Notify]<br>
 
