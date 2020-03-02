@@ -20,7 +20,7 @@ So far, there is only scenario that we can think of this<br>
 ## Possible flows:
 
 <a href="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Pay%20for%20something_Flow.png" title="View larger image">
-<img height="260" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Pay%20for%20something_Flow.png"/></a><br>
+<img height="186" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Pay%20for%20something_Flow.png"/></a><br>
 
 <br>
 
