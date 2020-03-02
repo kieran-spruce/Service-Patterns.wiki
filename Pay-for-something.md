@@ -8,7 +8,12 @@
 
 ## When to use this pattern:
 
-[insert text here]
+This pattern is to be used in circumstances where the users only reason for commencing their online journey is to pay for something.<br>
+<br>
+This is usually when they have received something such as a fine or they want to pay for their council tax. This is therefore usually a service that is forced upon the user as oppose to something the user has opted to do.
+So far, there is only scenario that we can think of this<br>
+<br>
+Scenario: The user is required to pay for a bill/fine they have received.
 
 <br>
 
