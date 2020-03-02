@@ -15,7 +15,7 @@
 ## Possible flows:
 
 <a href="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Pay%20for%20something_Flow.png" title="View larger image">
-<img width="800" height="260" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Pay%20for%20something_Flow.png"/></a><br>
+<img height="260" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Pay%20for%20something_Flow.png"/></a><br>
 
 <br>
 
