@@ -28,7 +28,7 @@ There are two scenarios for this service pattern. They are both similar apart fr
 
 <br>
 
-[User Details](insert link here) &nbsp;>&nbsp; [Eligibility Questions](insert link here) &nbsp;>&nbsp; [Check](insert link here) &nbsp;>&nbsp; [Book](insert link here) &nbsp;>&nbsp; [Pay](insert link here) &nbsp;>&nbsp; [Success, Error/Endpoint](insert link here) &nbsp;>&nbsp; [Manage](insert link here) &nbsp;>&nbsp; [Notify](insert link here)<br>
+Eligibility Questions &nbsp;>&nbsp; [User Details](insert link here) &nbsp;>&nbsp; [Manage](insert link here) &nbsp;>&nbsp; [Check](insert link here) &nbsp;>&nbsp; [Success, Error/Endpoint](insert link here) &nbsp;>&nbsp; [Notify](insert link here)<br>
 
 [insert links to design pattern pages]
 
