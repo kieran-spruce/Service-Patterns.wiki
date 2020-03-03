@@ -15,8 +15,8 @@ Examples of this could include the following: Applying to become a foster carer,
 As you can see, there are varying degrees of complication here and in most circumstances another service would follow on from this one. Unless the application was unsuccessful.<br>
 
 There are two scenarios for this service pattern. They are both similar apart from one discerning trait.<br>
-   * Scenario 1:  Applying for a service in order to determine eligibility and **not needing** to provide additional information after the first submission.<br>
-   * Scenario 2:  Applying for a service in order to determine eligibility and **needing** to provide additional information after the first submission.
+   * Scenario 1:  &nbsp;Applying for a service in order to determine eligibility and **not needing** to provide additional information after the first submission.<br>
+   * Scenario 2:  &nbsp;Applying for a service in order to determine eligibility and **needing** to provide additional information after the first submission.
 
 
 <br>
