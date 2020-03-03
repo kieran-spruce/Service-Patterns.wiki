@@ -29,7 +29,7 @@ There are two scenarios for this service pattern. They are both similar apart fr
 <br>
 
 Eligibility Questions &nbsp;>&nbsp; [User Details](insert link here) &nbsp;>&nbsp; [Manage](insert link here) &nbsp;>&nbsp; [Check](insert link here) &nbsp;>&nbsp; [Success, Error/Endpoint](insert link here) &nbsp;>&nbsp; [Notify](insert link here)<br>
-
+<br>
 [insert links to design pattern pages]
 
 ***
@@ -37,8 +37,8 @@ Eligibility Questions &nbsp;>&nbsp; [User Details](insert link here) &nbsp;>&nbs
 <a href="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Apply%20for%20something%20(extra)_Flow.png" title="View larger image">
 <img height="260" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Apply%20for%20something%20(extra)_Flow.png"/></a><br>
 <br>
-[User Details](insert link here) &nbsp;>&nbsp; [Eligibility Questions](insert link here) &nbsp;>&nbsp; [Check](insert link here) &nbsp;>&nbsp; [Book](insert link here) &nbsp;>&nbsp; [Success, Error/Endpoint](insert link here) &nbsp;>&nbsp; [Manage](insert link here) &nbsp;>&nbsp; [Notify](insert link here)<br>
-
+Eligibility Questions &nbsp;>&nbsp; [User Details](insert link here) &nbsp;>&nbsp; [Manage](insert link here) &nbsp;>&nbsp; [Check](insert link here) &nbsp;>&nbsp; [Success, Error/Endpoint](insert link here) &nbsp;>&nbsp; [Notify](insert link here) &nbsp;>&nbsp; Eligibility Questions &nbsp;>&nbsp; [Document Upload](insert link here) &nbsp;>&nbsp; [Success, Error/Endpoint](insert link here)<br>
+<br>
 [insert links to design pattern pages]
 
 <br>
