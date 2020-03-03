@@ -28,7 +28,7 @@ The potential scenarios we have identified are as follows:
 
 <br>
 
-[Report an asset](insert link here) &nbsp;>&nbsp; [Eligibility Questions](insert link here) &nbsp;>&nbsp; [Success, Error/Endpoint](insert link here) &nbsp;>&nbsp; [Manage](insert link here)<br>
+[Report an asset](insert link here) &nbsp;>&nbsp; Eligibility Questions &nbsp;>&nbsp; [Success, Error/Endpoint](insert link here) &nbsp;>&nbsp; [Manage](insert link here)<br>
 
 [insert links to design pattern pages]
 
@@ -39,7 +39,7 @@ The potential scenarios we have identified are as follows:
 <a href="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Report%20Something%20(issue)_Flow.png" title="View larger image">
 <img height="260" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Report%20Something%20(issue)_Flow.png"/></a><br>
 <br>
-[User Details](insert link here) &nbsp;>&nbsp; [Eligibility Questions](insert link here) &nbsp;>&nbsp; [Success, Error/Endpoint](insert link here) &nbsp;>&nbsp; [Manage](insert link here) &nbsp;>&nbsp; [Notify](insert link here)<br>
+[User Details](insert link here) &nbsp;>&nbsp; Eligibility Questions &nbsp;>&nbsp; [Success, Error/Endpoint](insert link here) &nbsp;>&nbsp; [Manage](insert link here) &nbsp;>&nbsp; [Notify](insert link here)<br>
 <br>
 
 [insert links to design pattern pages]
@@ -51,7 +51,7 @@ The potential scenarios we have identified are as follows:
 <a href="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Report%20Something%20(incident)_Flow.png" title="View larger image">
 <img height="260" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Report%20Something%20(incident)_Flow.png"/></a><br>
 <br>
-[User Details](insert link here) &nbsp;>&nbsp; [Eligibility Questions](insert link here) &nbsp;>&nbsp; [Success, Error/Endpoint](insert link here) &nbsp;>&nbsp; [Document Upload](insert link here) &nbsp;>&nbsp; [Check](insert link here) &nbsp;>&nbsp; [Notify](insert link here)<br>
+[User Details](insert link here) &nbsp;>&nbsp; Eligibility Questions &nbsp;>&nbsp; [Success, Error/Endpoint](insert link here) &nbsp;>&nbsp; [Document Upload](insert link here) &nbsp;>&nbsp; [Check](insert link here) &nbsp;>&nbsp; [Notify](insert link here)<br>
 <br>
 
 [insert links to design pattern pages]
