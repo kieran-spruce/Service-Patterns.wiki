@@ -8,14 +8,23 @@
 
 ## When to use this pattern:
 
-[insert text here]
+This pattern should be used when the users’ reason for commencing their online journey is to apply for a service that they believe they are eligible for. It is then up to the service and/or the rules that the service has put in place to decide if the user is eligible for that service.<br>
+
+Examples of this could include the following: Applying to become a foster carer, applying to receive a form of care i.e. domiciliary care, apply for a blue badge or applying for a dropped kerb.<br>
+
+As you can see, there are varying degrees of complication here and in most circumstances another service would follow on from this one. Unless the application was unsuccessful.<br>
+
+There are two scenarios for this service pattern. They are both similar apart from one discerning trait.<br>
+   * Scenario 1:  Applying for a service in order to determine eligibility and **not needing** to provide additional information after the first submission.<br>
+   * Scenario 2:  Applying for a service in order to determine eligibility and **needing** to provide additional information after the first submission.
+
 
 <br>
 
 ## Possible flows:
 
-<a href="[insert flow link]" title="View larger image">
-<img width="800" height="260" src="[insert flow link]"/></a><br>
+<a href="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Apply%20for%20something%20(no%20extra)_Flow.png" title="View larger image">
+<img height="260" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Apply%20for%20something%20(no%20extra)_Flow.png"/></a><br>
 
 <br>
 
@@ -25,8 +34,8 @@
 
 ***
 
-<a href="[insert flow link]" title="View larger image">
-<img width="600" height="260" src="[insert flow link]"/></a><br>
+<a href="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Apply%20for%20something%20(extra)_Flow.png" title="View larger image">
+<img height="260" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Apply%20for%20something%20(extra)_Flow.png"/></a><br>
 <br>
 [User Details](insert link here) &nbsp;>&nbsp; [Eligibility Questions](insert link here) &nbsp;>&nbsp; [Check](insert link here) &nbsp;>&nbsp; [Book](insert link here) &nbsp;>&nbsp; [Success, Error/Endpoint](insert link here) &nbsp;>&nbsp; [Manage](insert link here) &nbsp;>&nbsp; [Notify](insert link here)<br>
 
