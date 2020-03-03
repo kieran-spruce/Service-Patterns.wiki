@@ -45,15 +45,22 @@ Eligibility Questions &nbsp;>&nbsp; [User Details](insert link here) &nbsp;>&nbs
 
 ## Service requirements
 
-1.	&nbsp;&nbsp;<br>
+1.	&nbsp;&nbsp;Must know all the info that the user needs in order to complete the application.<br>
 
-2.	&nbsp;&nbsp;
-3.	&nbsp;&nbsp;
-4.	&nbsp;&nbsp;
-5.	&nbsp;&nbsp;
-6.	&nbsp;&nbsp;
-7.	&nbsp;&nbsp;
-8.	&nbsp;&nbsp;
+2.	&nbsp;&nbsp;Must be able to try to automate by using yes/no/data answers instead of open questions
+3.	&nbsp;&nbsp;Must know if they want the user to be able to pause their application progress
+4.	&nbsp;&nbsp;If required, must know their refund policy
+5.	&nbsp;&nbsp;Must know how they want to inform the user of the decision
+6.	&nbsp;&nbsp;Must be okay with the user tracking application progress in MyAccount
+7.	&nbsp;&nbsp;Must know your SLA’s
+8.	&nbsp;&nbsp;If required, must be able to accept upfront online payments
+9.	&nbsp;&nbsp;Must know of any possible legislation impacts
+10.	&nbsp;&nbsp;Must have a way of storing/processing uploaded documents
+11.	&nbsp;&nbsp;Must know what users next steps should be based on the possible answers given
+12.	&nbsp;&nbsp;Need to have a case management system in place
+13.	&nbsp;&nbsp;Must know all potential evidence required
+14.	&nbsp;&nbsp;Must have a plan if more information is required
+15.	&nbsp;&nbsp;Must have a decision matrix for answers to the questions (to determine what needs to be asked and what the outcomes could occur) 
 
 <br>
 
