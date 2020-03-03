@@ -24,7 +24,7 @@ So far, there is only scenario that we can think of this<br>
 
 <br>
 
-[Eligibility Questions](insert link here) &nbsp;>&nbsp; [Pay](insert link here) &nbsp;>&nbsp; [Success, Error/Endpoint](insert link here)<br>
+Eligibility Questions &nbsp;>&nbsp; [Pay](insert link here) &nbsp;>&nbsp; [Success, Error/Endpoint](insert link here)<br>
 
 [insert links to design pattern pages]
 
