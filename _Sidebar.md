@@ -14,5 +14,5 @@
 [Report something](https://github.com/kieran-spruce/Service-Patterns/wiki/Report-Something)<br>
 [Apply for something](https://github.com/kieran-spruce/Service-Patterns/wiki/Apply-for-Something)<br>
 <br>
-
 [Links to key documents](https://github.com/kieran-spruce/Service-Patterns/wiki/Links-to-key-documents)<br>
+<br>
