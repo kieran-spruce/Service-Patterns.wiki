@@ -14,7 +14,7 @@ The milestones where these key documents should be used are as follows:
 [input description of all]<br>
 [list all of the documents that can be used and in what scenario]<br>
 [link to each of the documents i.e. journey mapping]<br>
-,br>
+<br>
 
 ## Fill in the service specific content
 
