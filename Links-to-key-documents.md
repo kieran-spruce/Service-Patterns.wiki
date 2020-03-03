@@ -9,6 +9,12 @@ The milestones where these key documents should be used are as follows:
    * When you are ready to handover all of the work you have done with the service
 <br>
 
+## Discovery documents
+
+[input description of all]
+[list all of the documents that can be used and in what scenario]
+[link to each of the documents i.e. journey mapping]
+
 ## Fill in the service specific content
 
 This document is to be used when you have decided which pattern is applicable (after you have conducted your as-is discovery). &nbsp;This must also be used after you have been through all of the service requirements and you have managed to check them all off.<br>
@@ -18,6 +24,16 @@ This document includes all of the questions that need to be asked when you are f
 All of the answers to the questions should also be added to the document so that it can become a collation of answers from several services.<br>
 <br>
 [Find the document here](https://stockportcouncil.sharepoint.com/:x:/r/sites/col/dbd/_layouts/15/Doc.aspx?sourcedoc=%7BFB50DF85-9ED0-466E-95A7-CBE1DBCD265A%7D&file=SERVICE%20QUESTIONS%20v1.xlsx&action=default&mobileredirect=true)
+
+## Present pattern to the service
+
+[input description]
+[input link to document]
+
+## Service handover
+
+[input description]
+[input link to the document]
 
 ***
 
