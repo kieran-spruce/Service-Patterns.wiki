@@ -42,7 +42,7 @@ There are two possible scenarios for the user here:
 
 1.	&nbsp;&nbsp;Must know all the user details that you need to gather<br>
 
-2.	&nbsp;&nbsp;The service must be able to send notifications to the customer
+2.	&nbsp;&nbsp;The service must be able to send notifications to their users
 3.	&nbsp;&nbsp;Must know all the information you need to gather from your user
 4.	&nbsp;&nbsp;Must have the booking system implemented
 5.	&nbsp;&nbsp;Must understand how the booking system works
