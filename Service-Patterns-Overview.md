@@ -8,7 +8,7 @@
 <hr width="40%">
 
 ## What are Service Patterns?<br>
-Although as a council we offer many very different types of services, we recognise that there are common things that customers want to do ie: to book or pay for a service.  The Service Patterns provide a consistent way for customers to do these common things across various services
+Although as a council we offer many very different types of services, we recognise that there are common things that our service users want to do ie: to book or pay for a service.  The Service Patterns provide a consistent way for these users to do these common things across various services
 They are made up of several of the Design Patterns in a specific order. This creates common flows across many different council services.
 
 
