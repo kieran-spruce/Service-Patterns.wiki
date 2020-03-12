@@ -17,9 +17,9 @@ They are made up of several of the Design Patterns in a specific order. This cre
 ## Where are they used?<br>
 They are used where the Digital/Online journey starts as shown in the diagram below.<br>
 
-<a href="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/New%20Breakdown%20Flow.png" title="View larger image">
+<a href="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/New%20Breakdown%20Flow%202.png" title="View larger image">
 
-<img width="500" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/New%20Breakdown%20Flow.png" alt="the breakdown of Services to show where patterns fit in"></a><br>
+<img width="500" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/New%20Breakdown%20Flow%202.png" alt="the breakdown of Services to show where patterns fit in"></a><br>
 
 <br>
 
