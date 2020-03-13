@@ -31,7 +31,7 @@ They are used where the Digital/Online journey starts as shown in the diagram be
 ### here is an example of an online journey
 <a href="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/pattern%20flow%20example.png" title="View larger image">
 
-<img width="500" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/pattern%20flow%20example.png" alt="the breakdown of Services to show where patterns fit in"></a>
+<img src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/pattern%20flow%20example.png" alt="the breakdown of Services to show where patterns fit in"></a>
 <br>
 
 ### here is an example of an online form
