@@ -11,8 +11,13 @@
 Although as a council we offer many very different types of services, we recognise that there are common things that our service users want to do ie: to book or pay for a service.  The Service Patterns provide a consistent way for these users to do these common things across various services
 They are made up of several of the Design Patterns in a specific order. This creates common flows across many different council services.
 
+<br>
+
+## Why are they useful?<br>
+The patterns allow us to replicate best practice and offer a consistent, yet tailored, service to end users.  They have been rigorously tested with users in order to provide the best and most consistent service to users across our services.  By re-using our designs and user research we can reduce any variation that doesn’t add value.  This helps reduce costs and makes our processes easier to manage.
 
 <br>
+
 
 ## Where are they used?<br>
 They are used where the Digital/Online journey starts as shown in the diagram below.<br>
@@ -47,10 +52,7 @@ Ultimately the patterns are for the end user so that we can provide them with th
 
 <br>
 
-## Why are they useful?<br>
-The patterns allow us to replicate best practice and offer a consistent, yet tailored, service to end users.  They have been rigorously tested with users in order to provide the best and most consistent service to users across our services.  By re-using our designs and user research we can reduce any variation that doesn’t add value.  This helps reduce costs and makes our processes easier to manage.
 
-<br>
 
 ## How do they work?<br>
 
