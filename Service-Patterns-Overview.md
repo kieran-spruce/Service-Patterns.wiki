@@ -22,13 +22,13 @@ They are used where the Digital/Online journey starts as shown in the diagram be
 <img width="500" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/New%20Breakdown%20Flow%202.png" alt="the breakdown of Services to show where patterns fit in"></a>
 <br>
 
-### here is an example of a user journey
+### Here is an example of a user journey:
 <a href="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Web%201920%20%E2%80%93%201.png" title="View larger image">
 
 <img src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Web%201920%20%E2%80%93%201.png" alt="the breakdown of Services to show where patterns fit in"></a>
 <br>
 
-### here is an example of an online journey
+### Here is an example of an online journey:
 <a href="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/pattern%20flow%20example.png" title="View larger image">
 
 <img src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/pattern%20flow%20example.png" alt="the breakdown of Services to show where patterns fit in"></a>
