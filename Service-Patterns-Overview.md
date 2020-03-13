@@ -26,6 +26,7 @@ They are used where the Digital/Online journey starts as shown in the diagram be
 <a href="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Web%201920%20%E2%80%93%201.png" title="View larger image">
 
 <img src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/Web%201920%20%E2%80%93%201.png" alt="the breakdown of Services to show where patterns fit in"></a>
+<br>
 
 ### here is an example of an online journey
 <a href="[insert link here]" title="View larger image">
