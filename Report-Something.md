@@ -60,7 +60,7 @@ The potential scenarios we have identified are as follows:
 
 ## Service requirements
 
-1.	&nbsp;&nbsp;Must know all the information you need to gather from your user<br>
+1.	&nbsp;&nbsp;Must know all the info you need to gather from the user in order to offer them the service, &nbsp;&nbsp;including  personal details<br>
 
 2.	&nbsp;&nbsp;Must have your assets mapped on the ‘correct’ system
 3.	&nbsp;&nbsp;Must be able to tell the user if the asset has already been reported
