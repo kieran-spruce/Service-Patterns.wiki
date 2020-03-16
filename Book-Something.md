@@ -44,7 +44,7 @@ The differing step is that the service may or may not require payment from the u
 1.	&nbsp;&nbsp;Must know what details you need to collect from the user <br>
 
 2.	&nbsp;&nbsp;The service must be willing and able to send notifications to their users 
-3.	&nbsp;&nbsp;Must know all the info you need to gather from the user
+3.	&nbsp;&nbsp;Must know all the info you need to gather from the user in order to offer them the service, including  personal details
 4.	&nbsp;&nbsp;Must have the booking system already implemented
 5.	&nbsp;&nbsp;Must understand how the booking system works
 6.	&nbsp;&nbsp;Must know of any unique booking restrictions/rules
