@@ -67,7 +67,7 @@ The potential scenarios we have identified are as follows:
 4.	&nbsp;&nbsp;Each asset must be able to be easily referenced
 5.	&nbsp;&nbsp;Must have a case management system in place
 6.	&nbsp;&nbsp;Must have staff in place to go and assess the report
-7.	&nbsp;&nbsp;Must know if additional information is required. &nbsp;If so, must give option for user to give this information
+7.	&nbsp;&nbsp;Must know if additional information is required. &nbsp;If so, must give option for user to give this &nbsp;&nbsp;information
 8.	&nbsp;&nbsp;Must have ‘further contact’ option for after the user has made the report
 9.	&nbsp;&nbsp;Must know the users next steps and be able to give these clearly
 10.	&nbsp;&nbsp;Must know if image upload functionality is required or wanted
