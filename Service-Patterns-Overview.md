@@ -22,9 +22,9 @@ The patterns allow us to replicate best practice and offer a consistent, yet tai
 ## Where are they used?<br>
 They are used where the Digital/Online journey starts as shown in the diagram below.<br>
 
-<a href="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/New%20Breakdown%20Flow%202.png" title="View larger image">
+<a href="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/New%20Breakdown%20Flow%203.png" title="View larger image">
 
-<img width="500" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/New%20Breakdown%20Flow%202.png" alt="the breakdown of Services to show where patterns fit in"></a>
+<img width="500" src="https://raw.githubusercontent.com/kieran-spruce/Service-Patterns/master/images/New%20Breakdown%20Flow%203.png" alt="the breakdown of Services to show where patterns fit in"></a>
 <br>
 
 ### Here is an example of a user journey:
