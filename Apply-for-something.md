@@ -45,7 +45,7 @@ Eligibility Questions &nbsp;>&nbsp; [User Details](insert link here) &nbsp;>&nbs
 
 ## Service requirements
 
-1.	&nbsp;&nbsp;Must know all the info that the user needs in order to complete the application.<br>
+1.	&nbsp;&nbsp;Must know all the info you need to gather from the user in order to offer them the service, &nbsp;&nbsp;including  personal details<br>
 
 2.	&nbsp;&nbsp;Must be able to try to automate by using yes/no/data answers instead of open questions
 3.	&nbsp;&nbsp;Must know if they want the user to be able to pause their application progress
