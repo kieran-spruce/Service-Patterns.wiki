@@ -32,7 +32,7 @@ Eligibility Questions &nbsp;>&nbsp; [Pay](insert link here) &nbsp;>&nbsp; [Succe
 
 ## Service requirements
 
-1.	&nbsp;&nbsp;Must know what details you need to collect from the user<br>
+1.	&nbsp;&nbsp;Must know all the info you need to gather from the user in order to offer them the service, &nbsp;&nbsp;including  personal details<br>
 
 2.	&nbsp;&nbsp;Must be no follow up appointments (unless its debt recovery or debt advice)
 3.	&nbsp;&nbsp;Must be able to accept online payments
