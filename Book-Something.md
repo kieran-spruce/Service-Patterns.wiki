@@ -41,23 +41,22 @@ The differing step is that the service may or may not require payment from the u
 
 ## Service requirements
 
-1.	&nbsp;&nbsp;Must know what details you need to collect from the user <br>
+1.	&nbsp;&nbsp;Must know all the info you need to gather from the user in order to offer them the service, &nbsp;&nbsp;including  personal details <br>
 
 2.	&nbsp;&nbsp;The service must be willing and able to send notifications to their users 
-3.	&nbsp;&nbsp;Must know all the info you need to gather from the user in order to offer them the service, &nbsp;&nbsp;including  personal details
-4.	&nbsp;&nbsp;Must have the booking system already implemented
-5.	&nbsp;&nbsp;Must understand how the booking system works
-6.	&nbsp;&nbsp;Must know of any unique booking restrictions/rules
-7.	&nbsp;&nbsp;Must know the days that your appointments are on
-8.	&nbsp;&nbsp;Must know the start times for your appointments
-9.	&nbsp;&nbsp;Must know the length of their appointments
-10.	&nbsp;&nbsp;Must be able to represent appointments in a calendar style format
-11.	&nbsp;&nbsp;Cannot offer re-occurring appointments
-12.	&nbsp;&nbsp;Must be okay with only accepting upfront payments (if payment required)
-13.	&nbsp;&nbsp;Must be able to accept online payments (if payment required)
-14.	&nbsp;&nbsp;Must know the pricing for your service (if payment required)
-15.	&nbsp;&nbsp;Must have an idea of how the user can cancel/rearrange their appointment
-16.	&nbsp;&nbsp;Must have a refund policy in place (if payment required)
+3.	&nbsp;&nbsp;Must have the booking system already implemented
+4.	&nbsp;&nbsp;Must understand how the booking system works
+5.	&nbsp;&nbsp;Must know of any unique booking restrictions/rules
+6.	&nbsp;&nbsp;Must know the days that your appointments are on
+7.	&nbsp;&nbsp;Must know the start times for your appointments
+8.	&nbsp;&nbsp;Must know the length of their appointments
+9.	&nbsp;&nbsp;Must be able to represent appointments in a calendar style format
+10.	&nbsp;&nbsp;Cannot offer re-occurring appointments
+11.	&nbsp;&nbsp;Must be okay with only accepting upfront payments (if payment required)
+12.	&nbsp;&nbsp;Must be able to accept online payments (if payment required)
+13.	&nbsp;&nbsp;Must know the pricing for your service (if payment required)
+14.	&nbsp;&nbsp;Must have an idea of how the user can cancel/rearrange their appointment
+15.	&nbsp;&nbsp;Must have a refund policy in place (if payment required)
 
 <br>
 
